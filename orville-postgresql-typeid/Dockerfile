@@ -1,4 +1,4 @@
-FROM ghcr.io/flipstone/haskell-tools:debian-ghc-9.10.3-build-2026.10.21.67@sha256:d1e44470d87c65de63239c10ccde33e6254e8cf9ce4ec54071461c34cb30b450
+FROM ghcr.io/flipstone/haskell-tools:debian-ghc-9.10.3-build-2026.12.15.72@sha256:cb09507180375d676379ecd2c5d15b7fce6c220021299b7e3aedb63b62cd18ba
 
 ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update &&\
